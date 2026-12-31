@@ -1,365 +1,275 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Vishal-Porfolio</title>
-    <script>
-        (function(){
-            emailjs.init('vishalmurugan006@gmail.com'); 
-        })();
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="media/dist/css/bootstrap.min.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <link rel="icon" href="th.jpg" type="image/x-icon"> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vishal N | Junior AI Engineer</title>
+  <meta name="description" content="Vishal N works with data, machine learning and LLMs, from pipelines and dashboards to fine-tuning and RAG. Final-year AI and Data Science student looking for a junior AI Engineer role.">
+  <meta name="theme-color" content="#F9D9C6">
+  <meta property="og:title" content="Vishal N | Junior AI Engineer">
+  <meta property="og:description" content="Data, machine learning and LLMs. Based in Nagercoil, India.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..700&family=Anek+Tamil:wdth,wght@75..125,300..700&family=Noto+Sans+JP:wght@400..600&display=swap">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <header class="header">
-        <a href="#" class="logo">
-            <span class="logo__icon">Vishal</span>
-            <span class="animate" style="--i:1;"></span>
-        </a>
-        <div class="bx bx-menu" id="menu-icon"><span class="animate" style="--i:2;"></span></div>
-        <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#doings">Doings</a>
-            <a href="#contact">Contact</a>
-            <span class="active-nav"></span>
-            <span class="animate" style="--i:2;"></span>
-        </nav>
-    </header>
-    <section class="home show-animate" id="home">
-        <div class="home-content">
-            <h1> ようこそ!, I'm Vishal</h1> <strong><span class="ampersand">  & </span></strong>
-            <div class="text-animate">
-                <h2>I am a <span class="role" id="role">Data Engineer</span></h2>
-            </div>
-            <p>  Thanks for dropping in! I’m a Pre-Final Year AI & Data Science student exploring machine learning, and Japanese tech culture. I’m on the lookout for an internship—take a look around and let’s connect.</p>
-            <div class="btn-box btns">
-                <a href="Vishal_CV.pdf" class="btn" target="_blank"> My CV</a>   
-            </div>
-            <div class="btn-box btns">
-                <a href="mailto:vishalmurugan006@gmail.com" class="btn">Contact </a>
-            </div>
+
+  <nav class="spines" aria-label="Sections">
+    <a href="#intro" style="--i:0" aria-current="page"><span>Intro</span></a>
+    <a href="#about" style="--i:1"><span>About</span></a>
+    <a href="#work" style="--i:2"><span>Work</span></a>
+    <a href="#experience" style="--i:3"><span>Experience</span></a>
+    <a href="#skills" style="--i:4"><span>Skills</span></a>
+    <a href="#contact" style="--i:5"><span>Contact</span></a>
+  </nav>
+
+  <main class="stage">
+
+    <!-- Intro -->
+    <section class="leaf intro is-active" id="intro" style="--i:0" aria-labelledby="intro-title" tabindex="-1">
+      <div class="intro-text">
+        <h1 id="intro-title">Vishal N</h1>
+        <p class="lede">I love working with data: turning it into dashboards, training models on it, and exploring how LLMs work</p>
+        <p class="status">I learn LLMs and NLP by building: fine-tuning, RAG, model architectures and neural networks.</p>
+        <p class="status"><strong>Open to junior AI Engineer roles.</strong> Final year, AI and Data Science, in Nagercoil, India.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="#work">See my work</a>
+          <a class="btn btn-line" href="Vishal_Resume_AE.pdf" target="_blank" rel="noopener">Open résumé (PDF)</a>
         </div>
-        <div class="home-image">
-            <img src="images/imgbg.png" alt="Vishal ">
-        </div>
-        <div class="home-imgHover"></div>
-        <span class="animate home-img" style="--i:7;"></span>
+      </div>
+      <img class="portrait" src="images/vishal-portrait.webp" width="864" height="980" alt="Vishal smiling in a black shirt and glasses, with green hills behind him">
     </section>
-    <section class="about" id="about">
-        <h1 class="heading">About Meh<span class="animate scroll" style="--i:1;"></span></h1>
-        <div class="about-content">
-            <div class="col-md-6">
-                <h3>Hi there! Glad to see you here.<span class="animate scroll" style="--i:3;"></span></h3>
-                <p>I’m Vishal, a second-year B.Tech student in Artificial Intelligence and Data Science who lives at the intersection of data, design, and curiosity. Beyond Python, SQL, and analytics, I’m fascinated by machine learning systems—experimenting with convolutional neural networks, tinkering with retrieval-augmented generation workflows, and sharing what I learn through peer mentoring on campus. 
 
-                    A big part of my inspiration comes from Japan’s tech scene, which keeps me motivated to learn the language and understand its innovation culture. I’m also passionate about 3D experiences, exploring how immersive visuals can make AI insights more intuitive and engaging. 
-                    
-                    I’m actively seeking internships where I can bring this blend of ML exploration, global perspective, and creative energy to real-world projects, while continuing to level up alongside collaborative teams.
-            </div>
+    <!-- About -->
+    <section class="leaf about" id="about" style="--i:1" aria-labelledby="about-title" tabindex="-1">
+      <h2 id="about-title">I like the part between the data and the answer</h2>
+      <div class="about-grid">
+        <div class="story">
+          <p class="big">I love working with data. Sometimes it ends up in a dashboard, sometimes in a model, and the best days are when I find out why a model behaves the way it does.</p>
+          <p>LLMs and NLP are where I spend my curiosity. I don't stop at reading about an idea. I take it, build a small version and test it myself, whether that is fine-tuning a model, putting together a RAG system or working through an architecture.</p>
+          <p>I'm in the final year of a B.Tech in AI and Data Science. Most of what I know came from building things people could use: a platform for a chest clinic, a learning product at a startup I co-founded, and a data pipeline that stops when its numbers look wrong.</p>
+          <p>Running a startup taught me the other half of engineering: deciding what to build, splitting it across a team, and shipping it. Now I want to do that work inside a team of experienced AI engineers.</p>
+          <h3>Away from work</h3>
+          <p>I'm learning Japanese, which began with an interest in Japan's tech culture. I make 3D scenes in Blender, and I spent more than a year and a half at Toastmasters getting comfortable on a stage.</p>
         </div>
-        
+        <div class="side">
+          <h3>What I explore, hands on</h3>
+          <dl>
+            <div><dt>Fine-tuning</dt><dd>Adapting a trained model to a narrower job</dd></div>
+            <div><dt>RAG</dt><dd>Letting a model answer from documents it was never trained on</dd></div>
+            <div><dt>LLM architectures</dt><dd>How they read text, down to the bytes in my <a href="#work/unicode">evaluation study</a></dd></div>
+            <div><dt>Neural networks and algorithms</dt><dd>The basics underneath, starting with an <a href="https://github.com/Vishal-46/CNN" target="_blank" rel="noopener">image classifier</a></dd></div>
+          </dl>
+          <h3>Education</h3>
+          <p><strong>B.Tech, Artificial Intelligence and Data Science</strong><br>Stella Mary's College of Engineering, Nagercoil. Honors in Data Centred Technologies. Expected 2027, GPA 7.55 out of 10 through the 6th semester.</p>
         </div>
+      </div>
     </section>
-    <section class="education" id="education">
-        <h2 class="heading">My Journey  <span class="animate scroll" style="--i:1;"></span></h2>
-    
-        <div class="education-row">
-            <div class="education-column education-left">
-                <h3 class="title">Education  <span class="animate scroll" style="--i:2;"></span></h3>
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2016 - 2019</div>
-                        <h2>Secondary (till 8th)</h2>
-                        <h3>Madras Christian College Hr Sec School</h3>
-                        <h4>Chetpet, Chennai</h4>
-                        <p>I pursued my early education from 6th to 8th grade at Madras Christian College Hr Sec School, where I developed a strong foundation in academics and began exploring my interests. This period laid the groundwork for my future studies and personal growth.</p>
-                    </div>
-                </div>
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2019 - 2023</div>
-                        <h2>HSC</h2>
-                        <h3>SLB GOVT Hr Sec School</h3>
-                        <h4>Nagercoil, Kanyakumari</h4>
-                        <p>From 9th to 12th at SLB Govt Hr Sec School, I pursued the Maths-Biology group, where I developed both analytical and scientific skills. This experience sparked my interest in how data science can be applied to biological research and healthcare</p>
-                    </div>
-                </div>
-    
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2023 - 2027</div>
-                        <h2>B.Tech - Artificial Intelligence and Data Science*</h2>
-                        <h3><strong>Stella Mary's College of Engineering</strong></h3>
-                        <h4>Nagercoil, Kanyakumari</h4>
-                        <p>In my 2nd year at Stella Mary's College of Engineering, pursuing B.Tech in Artificial Intelligence and Data Science, I’ve been building a strong foundation in programming and understanding the basics of AI. This phase is helping me explore new opportunities and skills in the field.</p>
-                    </div>
-                </div>
-            </div>
-    
-            <div class="education-column education-right">
-                <h3 class="title">Engagement  (Participations )<span class="animate scroll" style="--i:2;"></span></h3>
-    
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2023 - Present</div>
-                        <h3><strong>'Toastmaster'</strong></h3>
-                        <p>In <strong>Toastmasters</strong>, I’ve had the opportunity to refine my public speaking, leadership, and communication skills through regular meetings and various roles. From delivering speeches to evaluating others, each session has helped me grow more confident and articulate, making it a crucial part of my personal and professional development journey.</p>
-                        <h3><strong>'Basher '</strong></h3>
-                       <p> <strong>Byte Bash Blitz</strong>, is an exciting platform where I immersed myself in various technical events and competitions. It allowed me to challenge myself, showcase my skills, and collaborate with peers who share a similar passion for technology. This experience not only expanded my technical knowledge but also strengthened my problem-solving and teamwork abilities.</p>
-                    </div>
-                </div>
-    
-                <div class="education-content">
-                    <div class="content">
-                        <div class="year"><i class='bx bxs-calendar'></i> 2023 - 2027</div>
-                        <h3>Hackathon</h3>
-                        <p>I participated in the Smart India Hackathon and the MSME Hackathon, where my team and I tackled real-world problems with innovative solutions. Our project, S-Bin, focused on promoting a clean environment through smart waste segregation and disposal. Our hard work and dedication paid off when we were awarded a seed money scheme by our college management to support our project, motivating us to continue our efforts in environmental sustainability.</p>
-                    </div>
-                </div>
-                </div>
-            </div>
+
+    <!-- Work -->
+    <section class="leaf work" id="work" style="--i:2" aria-labelledby="work-title" tabindex="-1">
+      <h2 id="work-title">Work</h2>
+      <div class="work-grid">
+        <div class="picker" role="tablist" aria-label="Projects">
+          <button role="tab" id="tab-pulse" aria-controls="p-pulse" aria-selected="true">Pulse<small>Stock market data pipeline</small></button>
+          <button role="tab" id="tab-unicode" aria-controls="p-unicode" aria-selected="false" tabindex="-1">Unicode in LLMs<small>Model evaluation study</small></button>
+          <button role="tab" id="tab-hepziba" aria-controls="p-hepziba" aria-selected="false" tabindex="-1">Hepziba<small>Chest clinic platform</small></button>
+          <button role="tab" id="tab-analyser" aria-controls="p-analyser" aria-selected="false" tabindex="-1">Dataset Analyser<small>Data quality and quick models</small></button>
+          <button role="tab" id="tab-notebook" aria-controls="p-notebook" aria-selected="false" tabindex="-1">Studio Notebook<small>Full-stack web app</small></button>
+          <button role="tab" id="tab-bin" aria-controls="p-bin" aria-selected="false" tabindex="-1">Smart Waste Bin<small>Hackathon hardware</small></button>
         </div>
-    </section>
-    <section class="skills-section" id="doings">
-        <h2 class="heading">Skills, Certifications & Projects</h2>
-    
-        <div class="skills-certifications-container">
-            <!-- Skills -->
-            <div class="skills-container">
-                <h3 class="subheading">Technical Skills & Projects</h3>
-                
-                <!-- Skills Overview -->
-                <div class="skills-overview">
-                    <h4 class="skills-title">Technical Stack</h4>
-                    <div class="skills-chips">
-                        <span class="skill-chip expert">Python</span>
-                        <span class="skill-chip advanced">SQL</span>
-                        <span class="skill-chip advanced">Pandas</span>
-                        <span class="skill-chip advanced">Power BI</span>
-                        <span class="skill-chip intermediate">Streamlit</span>
-                        <span class="skill-chip intermediate">Java</span>
-                        <span class="skill-chip intermediate">HTML/CSS</span>
-                        <span class="skill-chip intermediate">Git/GitHub</span>
-                        <span class="skill-chip advanced">Excel</span>
-                        <span class="skill-chip beginner">JavaScript</span>
-                        <span class="skill-chip intermediate">IoT</span>
-                        <span class="skill-chip intermediate">Data Visualization</span>
-                    </div>
-                </div>
+        <div class="panels">
+        <article class="project" role="tabpanel" id="p-pulse" aria-labelledby="tab-pulse">
+          <h3>Raw market bars in, trusted numbers out</h3>
+          <p>An ETL pipeline for Indian equity data. One-minute bars for 10 large NSE stocks stream in through Redpanda, then pass through three layers, each cleaner than the last.</p>
+          <figure class="layers">
+            <div class="layer bronze" style="--w:100%"><div class="bar"></div><p><strong>Bronze</strong><span>Everything, exactly as it arrived</span></p><b>7,236 <small>rows</small></b></div>
+            <div class="layer silver" style="--w:50%"><div class="bar"></div><p><strong>Silver</strong><span>Validated, with 3,618 duplicates removed</span></p><b>3,618 <small>rows</small></b></div>
+            <div class="layer gold" style="--w:1%"><div class="bar"></div><p><strong>Gold</strong><span>One intraday summary per stock</span></p><b>10 <small>rows</small></b></div>
+            <figcaption>One-minute bars from the sample run in the repo, which passed all 16 of its data quality checks</figcaption>
+          </figure>
+          <div class="notes">
+            <ul><li>Bad records go to a quarantine table instead of silently disappearing</li><li>A failed quality check fails the whole run, so bad output is caught before anyone relies on it</li><li>Streaming and daily batch results are reconciled against each other</li><li>34 unit tests and 3 integration tests</li></ul>
+            <div><h4>Built with</h4><p>Python, Redpanda, PySpark, Parquet, Docker, pytest</p></div>
+          </div>
+          <div class="project-links"><a class="more" href="https://github.com/Vishal-46/Pulse" target="_blank" rel="noopener">Code on GitHub</a><button type="button" class="next" hidden></button></div>
+        </article>
 
-                <!-- Projects Film Tape -->
-                <div class="container">
-                <div class="projects-carousel-section">
-                    <h4 class="projects-title">Featured Projects</h4>
-                    <div class="film-strip-container">
-                        <div class="film-strip">
-                            <div class="film-track" id="filmTrack">
-                                <!-- Project Card 1 -->
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="" alt="S-Bin Project" loading="lazy">
-                                        </div>
-                                        <p class="project-type">IoT & Data Engineering</p>
-                                        <a href="https://github.com/Vishal-46" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
+        <article class="project" role="tabpanel" id="p-unicode" aria-labelledby="tab-unicode">
+          <h3>Same word, different input</h3>
+          <p>Unicode can store the same letter whole (NFC) or in parts (NFD). People see no difference, but a model receives different input. This study measures whether its answers change. Try it here.</p>
+          <div class="lab">
+        <div class="lab-controls">
+          <label for="lab-input">Type Tamil or Japanese</label>
+          <input id="lab-input" type="text" value="மொழி" maxlength="16" autocomplete="off" spellcheck="false">
+          <div class="presets" role="group" aria-label="Examples">
+            <button type="button" data-text="மொழி" lang="ta">மொழி</button>
+            <button type="button" data-text="ことば" lang="ja">ことば</button>
+            <button type="button" data-text="கொடு" lang="ta">கொடு</button>
+            <button type="button" data-text="データ" lang="ja">データ</button>
+          </div>
+        </div>
+        <div class="lab-view">
+          <div class="lab-labels" aria-hidden="true"><span>NFC<small>Whole</small></span><span>NFD<small>In parts</small></span></div>
+          <div class="clusters" id="clusters"></div>
+        </div>
+        <p class="lab-result" id="lab-result" role="status"></p>
+        <noscript><p>This demo needs JavaScript. Example: the Tamil letter மொ is 2 code points in NFC and 3 in NFD.</p></noscript>
+      </div>
+          <div class="notes">
+            <ul><li>Comparing standard and byte-level LLMs on the same text in both forms</li><li>Testing 200 samples each in Tamil and Japanese, two scripts where letters split this way</li><li>Nearing completion and not yet published, so results will appear here when they are final</li></ul>
+            <div><h4>Built with</h4><p>Python, LLM evaluation, Unicode normalization</p></div>
+          </div>
+          <div class="project-links"><button type="button" class="next" hidden></button></div>
+        </article>
 
-                                <!-- Project Card 2 -->
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/4472C4/FFFFFF?text=Power+BI" alt="Power BI Dashboard" loading="lazy">
-                                        </div>
-                                        <p class="project-type">Business Intelligence</p>
-                                        <a href="https://github.com/Vishal-46" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-
-                                <!-- Project Card 3 -->
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/28A745/FFFFFF?text=Streamlit+App" alt="Staff Management System" loading="lazy">
-                                        </div>
-                                        <p class="project-type">Data Pipeline</p>
-                                        <a href="https://github.com/Vishal-46" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-
-                                <!-- Project Card 4 -->
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/6C757D/FFFFFF?text=Portfolio+Web" alt="Portfolio Website" loading="lazy">
-                                        </div>
-                                        <p class="project-type">Web Development</p>
-                                        <a href="https://github.com/Vishal-46/Vishal-Portfolio" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-
-                                <!-- Project Card 5 -->
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/FFC107/000000?text=Data+Analytics" alt="Data Analytics Pipeline" loading="lazy">
-                                        </div>
-                                        <p class="project-type">Data Engineering</p>
-                                        <a href="https://github.com/Vishal-46" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-
-                                <!-- Duplicate cards for continuous loop -->
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/FF6F61/FFFFFF?text=S-Bin+IoT" alt="S-Bin Project" loading="lazy">
-                                        </div>
-                                        <p class="project-type">IoT & Data Engineering</p>
-                                        <a href="https://github.com/Vishal-46" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/4472C4/FFFFFF?text=Power+BI" alt="Power BI Dashboard" loading="lazy">
-                                        </div>
-                                        <a href="https://github.com/Vishal-46" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/28A745/FFFFFF?text=Streamlit+App" alt="Staff Management System" loading="lazy">
-                                        </div>
-                                        <p class="project-type">Data Pipeline</p>
-                                        <a href="https://github.com/Vishal-46" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/6C757D/FFFFFF?text=Portfolio+Web" alt="Portfolio Website" loading="lazy">
-                                        </div>
-                                        <a href="https://github.com/Vishal-46/Vishal-Portfolio" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-
-                                <div class="film-card">
-                                    <div class="film-frame">
-                                        <div class="project-image">
-                                            <img src="https://via.placeholder.com/200x120/FFC107/000000?text=Data+Analytics" alt="Data Analytics Pipeline" loading="lazy">
-                                        </div>
-                                        <p class="project-type">Data Engineering</p>
-                                        <a href="https://github.com/Vishal-46" class="film-btn">View Project</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- Film Perforations -->
-                        <div class="film-perforations top"></div>
-                        <div class="film-perforations bottom"></div>
-                    </div>
-                </div>
-                </div>
+        <article class="project" role="tabpanel" id="p-hepziba" aria-labelledby="tab-hepziba">
+          <h3>One clinic, one set of patient records</h3>
+          <p>A patient mobile app and a doctor and admin dashboard for a chest clinic in Nagercoil, covering the visit from booking to bill. Built with a teammate.</p>
+          <figure class="system">
+            <div class="ends">
+              <div><strong>Patient app</strong><span>React Native</span></div>
+              <div><strong>Doctor and admin dashboard</strong><span>React</span></div>
             </div>
-    
-        </div>
-    </section>
-    <section class="contact" id="contact">
-        <div class="contact" id="contact">
-            <h2 class="heading">Contact Me! </h2>
-            <form id="contact-form" class="contact-form">
-                <div class="form-group">
-                    <label for="fullname">Full Name:</label>
-                    <input type="text" id="fullname" name="fullname" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="mobile">Mobile Number:</label>
-                    <input type="text" id="mobile" name="mobile" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message:</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                </div>
-                <button type="submit" class="btn">Send Message</button>
-            </form>
-            
-        </div>
-    </section>
-    
-    
-    
-    <footer>
-        <p>&copy; 2024 Vishal. All Rights Reserved.</p>
-        <div class="social-icons" id="btn-box btns">
-            <a href="https://www.linkedin.com/in/vishaln24" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/Vishal-46" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="mailto:vishalmurugan006@gmail.com"><i class="fas fa-envelope"></i></a>
-            <a href="https://www.instagram.com/_zoro._.juro_/" target="_blank"><i class="fab fa-instagram"></i></a>
-        </div><span class="animate" style="--i:4;"></span> 
-    </footer>
-    
+            <div class="gate"><strong>API with role checks</strong><span>Patient, doctor and admin each see only what their role allows</span></div>
+            <div class="store"><strong>PostgreSQL</strong>
+              <ul><li>Appointments</li><li>Visit history</li><li>Prescriptions</li><li>Reminders</li><li>Billing</li><li>Inventory</li></ul>
+            </div>
+          </figure>
+          <div class="notes">
+            <ul><li>My part: the core backend, sign-in and sessions, and the patient mobile app</li><li>Designed the PostgreSQL schema for patient records</li><li>Short-lived access tokens with rotating refresh tokens. A reused token ends every session in its family</li><li>Google sign-in handled on the server, so no client keys sit in the app</li></ul>
+            <div><h4>Built with</h4><p>Node.js, Express, PostgreSQL, React, React Native</p></div>
+          </div>
+          <div class="project-links"><a class="more" href="https://hepziba.vercel.app" target="_blank" rel="noopener">Live site</a><a class="more" href="https://github.com/Vishal-46/HEPZIBA" target="_blank" rel="noopener">Code on GitHub</a><button type="button" class="next" hidden></button></div>
+        </article>
 
-    <script src="script.js"></script>
-    <script src="media/dist/js/bootstrap.bundle.js"></script>
-    
-    <!-- Film Tape JavaScript -->
-    <script>
-        // Enhanced film tape functionality
-        document.addEventListener('DOMContentLoaded', function() {
-            const filmTrack = document.getElementById('filmTrack');
-            const filmContainer = document.querySelector('.film-strip-container');
-            
-            // Pause animation on hover
-            filmContainer.addEventListener('mouseenter', function() {
-                filmTrack.style.animationPlayState = 'paused';
-            });
-            
-            filmContainer.addEventListener('mouseleave', function() {
-                filmTrack.style.animationPlayState = 'running';
-            });
-            
-            // Add click interaction to film cards
-            const filmCards = document.querySelectorAll('.film-card');
-            filmCards.forEach(card => {
-                card.addEventListener('click', function(e) {
-                    if (!e.target.classList.contains('film-btn')) {
-                        // Pause animation and highlight card
-                        filmTrack.style.animationPlayState = 'paused';
-                        card.style.transform = 'scale(1.1)';
-                        card.style.zIndex = '10';
-                        
-                        // Resume after 2 seconds
-                        setTimeout(() => {
-                            filmTrack.style.animationPlayState = 'running';
-                            card.style.transform = '';
-                            card.style.zIndex = '';
-                        }, 2000);
-                    }
-                });
-            });
-        });
-    </script>
+        <article class="project" role="tabpanel" id="p-analyser" aria-labelledby="tab-analyser">
+          <h3>Know your dataset before you trust it</h3>
+          <p>Upload a CSV, Excel or JSON file and get the first hour of data work done: what is missing, what is duplicated, and whether a simple model finds a pattern.</p>
+          <figure><ol class="flow"><li><strong>Upload</strong><span>CSV, Excel or JSON</span></li><li><strong>Check</strong><span>Missing values and duplicates</span></li><li><strong>Explore</strong><span>Distributions and statistics</span></li><li><strong>Model</strong><span>KNN classification or K-means clusters</span></li></ol></figure>
+          <div class="notes">
+            <ul><li>Split into separate modules for quality checks, exploration, insights and modelling</li><li>Spots a continuous target and offers to bin it before classifying</li><li>Projects clusters down to two dimensions with PCA so they can be seen</li></ul>
+            <div><h4>Built with</h4><p>Python, Streamlit, Pandas, scikit-learn, Plotly</p></div>
+          </div>
+          <div class="project-links"><a class="more" href="https://github.com/Vishal-46/Dataset-analyser" target="_blank" rel="noopener">Code on GitHub</a><button type="button" class="next" hidden></button></div>
+        </article>
+
+        <article class="project" role="tabpanel" id="p-notebook" aria-labelledby="tab-notebook">
+          <h3>A notebook for people who design spaces</h3>
+          <p>Sketches, measurements and feedback from a studio project scatter fast. Studio Notebook keeps them together, organised as books, pages and notes.</p>
+          <figure class="nest"><div><strong>Book</strong><span>One project</span><div><strong>Page</strong><span>One idea, with images and a CSV export of the book</span><div><strong>Notes</strong><span>Dimensions, markers placed on images, and reminders</span></div></div></div></figure>
+          <div class="notes">
+            <ul><li>Wrote the REST API: accounts, books, pages, image uploads, reminders and a dashboard</li><li>Session cookies with CSRF protection and hashed passwords</li><li>Every query is scoped to its owner, so one account cannot open another's book</li></ul>
+            <div><h4>Built with</h4><p>Python, FastAPI, SQLAlchemy, JavaScript</p></div>
+          </div>
+          <div class="project-links"><a class="more" href="https://studio-notebook.vercel.app" target="_blank" rel="noopener">Live site</a><a class="more" href="https://github.com/Vishal-46/StudioNotebook" target="_blank" rel="noopener">Code on GitHub</a><button type="button" class="next" hidden></button></div>
+        </article>
+
+        <article class="project" role="tabpanel" id="p-bin" aria-labelledby="tab-bin">
+          <h3>A bin that sorts what you throw away</h3>
+          <p>Recycling fails at the bin, when everything lands in the same bag. Our team built a sensor-based prototype that separates waste as it is dropped in.</p>
+          <figure class="binfig"><svg viewBox="0 0 560 220" role="img" aria-label="Diagram: a sensor reads an item, an Arduino board decides, and the item drops into one of two compartments">
+              <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M96 110h72M296 110h72"/><path d="m160 102 8 8-8 8M360 102l8 8-8 8"/>
+                <circle cx="56" cy="110" r="36"/><circle cx="56" cy="110" r="14" fill="#F3B75F" stroke="none"/>
+                <rect x="180" y="64" width="104" height="92" rx="8" fill="#7D2C3A"/>
+                <rect x="208" y="90" width="48" height="40" rx="4" fill="#FFF3E2" stroke="none"/>
+                <path d="M196 64v-12m18 12v-12m18 12v-12m18 12v-12m18 12v-12M196 156v12m18-12v12m18-12v12m18-12v12m18-12v12"/>
+                <path d="M384 48h152l-14 124H398z" fill="#7D2C3A"/><path d="M460 48v124M376 48h168"/>
+                <path d="m395 100 6 52a6 6 0 0 0 6 6h41v-58z" fill="#F3B75F" stroke="none"/><path d="M472 124h45l-4 34h-41z" fill="#F58F74" stroke="none"/>
+              </g>
+              <g fill="currentColor" font-size="17" text-anchor="middle"><text x="56" y="206">Sensor</text><text x="232" y="206">Arduino</text><text x="460" y="206">Sorted waste</text></g>
+            </svg></figure>
+          <div class="notes">
+            <ul><li>Prototyped the sensor system with an Arduino and breadboard circuits</li><li>Entered in the Smart India Hackathon</li><li>Won a seed money grant from the college to continue the work</li></ul>
+            <div><h4>Built with</h4><p>Arduino, sensors, circuit prototyping</p></div>
+          </div>
+          <div class="project-links"><button type="button" class="next" hidden></button></div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="leaf experience" id="experience" style="--i:3" aria-labelledby="exp-title" tabindex="-1">
+      <h2 id="exp-title">Experience</h2>
+      <p class="intro-line">Four roles, overlapping, all alongside my degree. Pick one to read about it.</p>
+      <div class="chart">
+        <div class="axis" aria-hidden="true"><span style="--m:0">Jun 2025</span><span style="--m:7">Jan 2026</span><span class="now">Now</span></div>
+        <div class="lanes" role="tablist" aria-label="Roles">
+          <button role="tab" id="tab-scopio" aria-controls="r-scopio" aria-selected="true" style="--from:3;--len:16;--solid:4" class="bar tail"><span>Scopio</span></button>
+          <button role="tab" id="tab-bbb" aria-controls="r-bbb" aria-selected="false" tabindex="-1" style="--from:2;--len:17;--solid:17" class="bar"><span>Byte-Bash-Blitz</span></button>
+          <button role="tab" id="tab-toast" aria-controls="r-toast" aria-selected="false" tabindex="-1" style="--from:0;--len:8;--solid:8" class="bar"><span>Toastmasters</span></button>
+          <button role="tab" id="tab-studai" aria-controls="r-studai" aria-selected="false" tabindex="-1" style="--from:0;--len:4;--solid:4" class="bar"><span>StudAI</span></button>
+        </div>
+      </div>
+      <div class="roles">
+        <article class="role" role="tabpanel" id="r-scopio" aria-labelledby="tab-scopio">
+          <header><h3>Co-founder and COO</h3><p>Scopio, EdTech startup, closed in 2026</p><p class="when">Sep 2025 – 2026</p></header>
+          <div class="told"><p>I ran operations and product planning, and I also built the thing: the backend and database behind our interactive learning platform.</p><ul><li>Coordinated a team of 10 across product and operations</li><li>Took the platform from plan to real users</li><li>Designed and built its backend and database</li></ul></div>
+          <p class="figure"><b>350</b> students and institutions reached</p>
+        </article>
+        <article class="role" role="tabpanel" id="r-bbb" aria-labelledby="tab-bbb">
+          <header><h3>IT Organizer</h3><p>Byte-Bash-Blitz, student tech community</p><p class="when">Aug 2025 – present</p></header>
+          <div class="told"><p>I am the IT lead for a student tech community. I look after the software and data it runs on, and help members build skills outside class.</p><ul><li>Help manage the community's software and data</li><li>Organize club programs and skill-building sessions</li></ul></div>
+          <p class="figure"><b>54</b> members in the community</p>
+        </article>
+        <article class="role" role="tabpanel" id="r-toast" aria-labelledby="tab-toast">
+          <header><h3>VP Education and Treasurer</h3><p>Toastmasters, public speaking club</p><p class="when">Jun 2025 – Jan 2026</p></header>
+          <div class="told"><p>Two roles at once: planning what members learn, and looking after the money. It is also where I learned to explain technical work to people who are not technical.</p><ul><li>Planned and ran club programs as VP Education</li><li>Served as club treasurer</li><li>Speaking and giving feedback regularly as a member</li></ul></div>
+          <p class="figure"><b>1.5+</b> years as a member</p>
+        </article>
+        <article class="role" role="tabpanel" id="r-studai" aria-labelledby="tab-studai">
+          <header><h3>UI/UX and AI Intern</h3><p>StudAI, internship</p><p class="when">Jun – Sep 2025</p></header>
+          <div class="told"><p>My first industry internship. I automated repetitive internal work with n8n and joined the team behind StudAI Genie.</p><ul><li>Built n8n automation workflows for internal processes</li><li>Helped the StudAI Genie team coordinate tasks and delivery</li></ul></div>
+          <p class="figure"><b>4</b> months of automation and product work</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="leaf skills" id="skills" style="--i:4" aria-labelledby="skills-title" tabindex="-1">
+      <h2 id="skills-title">Skills, and where I used them</h2>
+      <div class="skill-rows">
+        <article><h3>LLMs and AI</h3><p class="tools">LLM evaluation, fine-tuning, RAG, NLP, n8n</p><p>Evaluation in <a href="#work/unicode">Unicode in LLMs</a>, automation at <a href="#experience/studai">StudAI</a>, and my own fine-tuning and RAG experiments.</p></article>
+        <article><h3>Machine learning</h3><p class="tools">Neural networks, PyTorch, TensorFlow/Keras, scikit-learn, CUDA</p><p>Quick models in <a href="#work/analyser">Dataset Analyser</a>, a Keras <a href="https://github.com/Vishal-46/CNN" target="_blank" rel="noopener">image classifier</a>, and PyTorch experiments on my own GPU.</p></article>
+        <article><h3>Data engineering</h3><p class="tools">Python, SQL, PySpark, Redpanda, Airflow, dbt, DuckDB, Power BI</p><p>Streaming, layered storage and quality checks in <a href="#work/pulse">Pulse</a>.</p></article>
+        <article><h3>Backend and tools</h3><p class="tools">PostgreSQL, FastAPI, Node.js, Docker, Git</p><p>Schemas, sign-in and APIs for <a href="#work/hepziba">Hepziba</a>, <a href="#work/notebook">Studio Notebook</a> and <a href="#experience/scopio">Scopio</a>.</p></article>
+      </div>
+      <h3 class="certs-title">Certificates and programs</h3>
+      <ul class="certs">
+        <li>Data Science for Engineers<span>IIT Madras</span></li>
+        <li>Cloud Foundations<span>AWS Academy</span></li>
+        <li>Fundamentals of C#<span>Microsoft, 2024</span></li>
+        <li>Campus Mantri<span>GeeksforGeeks</span></li>
+      </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="leaf contact" id="contact" style="--i:5" aria-labelledby="contact-title" tabindex="-1">
+      <div>
+        <h2 id="contact-title">Hiring a junior AI Engineer? Write to me</h2>
+        <p class="open-to">I'm looking for work on LLMs, NLP, machine learning or the data behind them. Data and ML engineering roles are welcome too, and so are open-source projects.</p>
+      </div>
+      <div>
+        <div class="mail">
+          <a href="mailto:vishalmurugan006@gmail.com">vishalmurugan006<wbr>@gmail.com</a>
+          <button class="btn btn-solid" type="button" id="copy">Copy email</button>
+        </div>
+        <p class="starters">Start an email about <a href="mailto:vishalmurugan006@gmail.com?subject=A%20role%20for%20you">a role</a>, <a href="mailto:vishalmurugan006@gmail.com?subject=Your%20LLM%20evaluation%20study">my research</a> or <a href="mailto:vishalmurugan006@gmail.com?subject=A%20project%20idea">a project idea</a></p>
+      </div>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/vishaln24" target="_blank" rel="noopener">LinkedIn<span>in/vishaln24</span></a></li>
+        <li><a href="https://github.com/Vishal-46" target="_blank" rel="noopener">GitHub<span>Vishal-46</span></a></li>
+        <li><a href="Vishal_Resume_AE.pdf" target="_blank" rel="noopener">Résumé<span>PDF, 1 page</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
